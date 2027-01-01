@@ -1,0 +1,6 @@
+state,Ogero,Private,Alfa,Touch,Satellite,greedy
+"14:00, video call starts, on Ogero, Ogero falling for 40 min",-4.26,-4.77,-5.7,-5.48,-9.75,Ogero
+"14:00, video call starts, on Ogero, all links steady",-2.16,-4.66,-5.42,-5.45,-9.81,Ogero
+"20:30, streaming, on Private, Private jammed (3 Mbps)",-2.26,-2.91,-2.63,-2.64,-3.25,Ogero
+"20:30, download, Private jammed, Alfa bundle 10% left",-3.4,-3.83,-3.62,-3.6,-5.39,Ogero
+"15:00, call going on on Alfa, one low reading on Alfa",-4.67,-4.59,-2.58,-4.92,-8.76,Alfa

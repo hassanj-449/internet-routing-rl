@@ -1,0 +1,388 @@
+{
+  "rule_validation_return": -7.420428188286297,
+  "random_validation_return": -105.6323339126933,
+  "stability": [
+    {
+      "seed": 0,
+      "peak": -3.643582119377436,
+      "peak_step": 280000,
+      "final": -6.039920733937854
+    },
+    {
+      "seed": 1,
+      "peak": -3.6478960746550237,
+      "peak_step": 130000,
+      "final": -3.82343492281104
+    },
+    {
+      "seed": 2,
+      "peak": -3.184306120515359,
+      "peak_step": 210000,
+      "final": -4.202603276547876
+    },
+    {
+      "seed": 3,
+      "peak": -3.4716659687652487,
+      "peak_step": 180000,
+      "final": -4.28969259185475
+    },
+    {
+      "seed": 4,
+      "peak": -3.8297393144649403,
+      "peak_step": 185000,
+      "final": -4.920139633469931
+    }
+  ],
+  "seed_spread_final_validation": 2.216485811126814,
+  "representative_seed": 4,
+  "typical_seed": 10012,
+  "failure_seed": 10017,
+  "dqn_better_days": 24,
+  "n_test": 30,
+  "typical": {
+    "return": -2.4856051366295167,
+    "cost": 1.05975,
+    "quality": 99.83580051391101,
+    "dropped_calls": 0.0,
+    "switches": 23.0
+  },
+  "typical_rule": {
+    "return": -7.1999999999999975,
+    "cost": 0.30000000000000004,
+    "quality": 100.0,
+    "dropped_calls": 2.0,
+    "switches": 18.0
+  },
+  "failure": {
+    "return": -16.946875643224505,
+    "cost": 2.311499999999999,
+    "quality": 95.40870565928145,
+    "dropped_calls": 2.0,
+    "switches": 29.0
+  },
+  "failure_rule": {
+    "return": -9.968093962303174,
+    "cost": 2.7525000000000004,
+    "quality": 99.89418916146762,
+    "dropped_calls": 2.0,
+    "switches": 21.0
+  },
+  "walkthrough_dqn_events": [
+    {
+      "step": 0,
+      "time": "00:00",
+      "from": "start",
+      "to": "Ogero",
+      "why": "House idle: stays on Ogero"
+    },
+    {
+      "step": 7,
+      "time": "01:10",
+      "from": "Ogero",
+      "to": "Alfa",
+      "why": "House idle: moves to Alfa"
+    },
+    {
+      "step": 9,
+      "time": "01:30",
+      "from": "Alfa",
+      "to": "Private",
+      "why": "Moves Alfa -> Private for browsing"
+    },
+    {
+      "step": 22,
+      "time": "03:40",
+      "from": "Private",
+      "to": "Alfa",
+      "why": "House idle: moves to Alfa"
+    },
+    {
+      "step": 28,
+      "time": "04:40",
+      "from": "Alfa",
+      "to": "Ogero",
+      "why": "Moves Alfa -> Ogero for browsing"
+    },
+    {
+      "step": 36,
+      "time": "06:00",
+      "from": "Ogero",
+      "to": "Alfa",
+      "why": "House idle: moves to Alfa"
+    },
+    {
+      "step": 37,
+      "time": "06:10",
+      "from": "Alfa",
+      "to": "Private",
+      "why": "Moves Alfa -> Private for streaming"
+    },
+    {
+      "step": 38,
+      "time": "06:20",
+      "from": "Private",
+      "to": "Ogero",
+      "why": "Moves Private -> Ogero for streaming"
+    },
+    {
+      "step": 40,
+      "time": "06:40",
+      "from": "Ogero",
+      "to": "Private",
+      "why": "Moves Ogero -> Private for streaming: Ogero has been falling for 30 min"
+    },
+    {
+      "step": 46,
+      "time": "07:40",
+      "from": "Private",
+      "to": "Alfa",
+      "why": "House idle: moves to Alfa"
+    },
+    {
+      "step": 55,
+      "time": "09:10",
+      "from": "Alfa",
+      "to": "Ogero",
+      "why": "House idle: moves to Ogero"
+    },
+    {
+      "step": 59,
+      "time": "09:50",
+      "from": "Ogero",
+      "to": "Private",
+      "why": "Moves Ogero -> Private for browsing: Ogero has been falling for 30 min"
+    },
+    {
+      "step": 71,
+      "time": "11:50",
+      "from": "Private",
+      "to": "Ogero",
+      "why": "Moves Private -> Ogero for streaming"
+    },
+    {
+      "step": 85,
+      "time": "14:10",
+      "from": "Ogero",
+      "to": "Alfa",
+      "why": "Moves Ogero -> Alfa for online game"
+    },
+    {
+      "step": 86,
+      "time": "14:20",
+      "from": "Alfa",
+      "to": "Ogero",
+      "why": "Moves Alfa -> Ogero for online game"
+    },
+    {
+      "step": 90,
+      "time": "15:00",
+      "from": "Ogero",
+      "to": "Touch",
+      "why": "Moves Ogero -> Touch for online game: Ogero has been falling for 30 min"
+    },
+    {
+      "step": 92,
+      "time": "15:20",
+      "from": "Touch",
+      "to": "Private",
+      "why": "House idle: moves to Private"
+    },
+    {
+      "step": 96,
+      "time": "16:00",
+      "from": "Private",
+      "to": "Ogero",
+      "why": "House idle: moves to Ogero"
+    },
+    {
+      "step": 104,
+      "time": "17:20",
+      "from": "Ogero",
+      "to": "Private",
+      "why": "Moves Ogero -> Private for streaming: Ogero has been falling for 30 min"
+    },
+    {
+      "step": 112,
+      "time": "18:40",
+      "from": "Private",
+      "to": "Alfa",
+      "why": "Moves Private -> Alfa for browsing"
+    },
+    {
+      "step": 114,
+      "time": "19:00",
+      "from": "Alfa",
+      "to": "Ogero",
+      "why": "Moves Alfa -> Ogero for browsing"
+    },
+    {
+      "step": 123,
+      "time": "20:30",
+      "from": "Ogero",
+      "to": "Alfa",
+      "why": "Moves Ogero -> Alfa for browsing: Ogero has been falling for 30 min"
+    },
+    {
+      "step": 125,
+      "time": "20:50",
+      "from": "Alfa",
+      "to": "Private",
+      "why": "Moves Alfa -> Private for online game"
+    },
+    {
+      "step": 129,
+      "time": "21:30",
+      "from": "Private",
+      "to": "Ogero",
+      "why": "Moves Private -> Ogero for online game"
+    }
+  ],
+  "walkthrough_rule_events": [
+    {
+      "step": 0,
+      "time": "00:00",
+      "from": "start",
+      "to": "Ogero",
+      "why": "House idle: stays on Ogero"
+    },
+    {
+      "step": 37,
+      "time": "06:10",
+      "from": "Ogero",
+      "to": "Private",
+      "why": "Moves Ogero -> Private for streaming: Ogero has been falling for 30 min"
+    },
+    {
+      "step": 38,
+      "time": "06:20",
+      "from": "Private",
+      "to": "Ogero",
+      "why": "Moves Private -> Ogero for streaming"
+    },
+    {
+      "step": 39,
+      "time": "06:30",
+      "from": "Ogero",
+      "to": "Private",
+      "why": "Moves Ogero -> Private for streaming: Ogero measures 3.8 Mbps, 5 needed"
+    },
+    {
+      "step": 51,
+      "time": "08:30",
+      "from": "Private",
+      "to": "Ogero",
+      "why": "CALL DROPPED: changed link during the call"
+    },
+    {
+      "step": 61,
+      "time": "10:10",
+      "from": "Ogero",
+      "to": "Private",
+      "why": "Moves Ogero -> Private for browsing: Ogero has been falling for 30 min"
+    },
+    {
+      "step": 69,
+      "time": "11:30",
+      "from": "Private",
+      "to": "Ogero",
+      "why": "CALL DROPPED: changed link during the call"
+    },
+    {
+      "step": 75,
+      "time": "12:30",
+      "from": "Ogero",
+      "to": "Private",
+      "why": "Moves Ogero -> Private for streaming: Ogero measures 4.4 Mbps, 5 needed"
+    },
+    {
+      "step": 76,
+      "time": "12:40",
+      "from": "Private",
+      "to": "Ogero",
+      "why": "Moves Private -> Ogero for streaming"
+    },
+    {
+      "step": 78,
+      "time": "13:00",
+      "from": "Ogero",
+      "to": "Private",
+      "why": "Moves Ogero -> Private for streaming: Ogero measures 4.5 Mbps, 5 needed"
+    },
+    {
+      "step": 79,
+      "time": "13:10",
+      "from": "Private",
+      "to": "Ogero",
+      "why": "Moves Private -> Ogero for streaming"
+    },
+    {
+      "step": 104,
+      "time": "17:20",
+      "from": "Ogero",
+      "to": "Private",
+      "why": "Moves Ogero -> Private for streaming: Ogero has been falling for 30 min"
+    },
+    {
+      "step": 114,
+      "time": "19:00",
+      "from": "Private",
+      "to": "Ogero",
+      "why": "Moves Private -> Ogero for browsing"
+    },
+    {
+      "step": 125,
+      "time": "20:50",
+      "from": "Ogero",
+      "to": "Private",
+      "why": "Moves Ogero -> Private for online game: Ogero has been falling for 30 min"
+    },
+    {
+      "step": 128,
+      "time": "21:20",
+      "from": "Private",
+      "to": "Ogero",
+      "why": "Moves Private -> Ogero for online game: Private has been falling for 30 min"
+    },
+    {
+      "step": 135,
+      "time": "22:30",
+      "from": "Ogero",
+      "to": "Touch",
+      "why": "Moves Ogero -> Touch for streaming: Ogero measures 5.0 Mbps, 5 needed"
+    },
+    {
+      "step": 136,
+      "time": "22:40",
+      "from": "Touch",
+      "to": "Ogero",
+      "why": "Moves Touch -> Ogero for streaming: Touch measures 4.9 Mbps, 5 needed"
+    },
+    {
+      "step": 142,
+      "time": "23:40",
+      "from": "Ogero",
+      "to": "Touch",
+      "why": "Moves Ogero -> Touch for streaming: Ogero has been falling for 30 min"
+    },
+    {
+      "step": 143,
+      "time": "23:50",
+      "from": "Touch",
+      "to": "Ogero",
+      "why": "Moves Touch -> Ogero for streaming"
+    }
+  ],
+  "dqn_satellite_share_download": 0.0,
+  "rule_satellite_share_download": 0.11827956989247312,
+  "drops_dqn": {
+    "dropped_by_switching": 10,
+    "dropped_by_slow_link": 2
+  },
+  "drops_rule": {
+    "dropped_by_switching": 41,
+    "dropped_by_slow_link": 0
+  },
+  "q_start_predicted_mean": -1.7416291038195293,
+  "q_start_actual_mean": -1.8522441720323286,
+  "q_start_corr": -0.19081962322465973
+}

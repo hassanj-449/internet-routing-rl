@@ -1,0 +1,18 @@
+{
+  "tag": "loophole",
+  "seed": 0,
+  "env_kwargs": {
+    "history": 4,
+    "drop_penalty": 0.0,
+    "switch_cost": 0.0
+  },
+  "total_timesteps": 300000,
+  "wall_clock_seconds": 342.88848781585693,
+  "hardware": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+    "cpu_count": 8,
+    "device": "cpu",
+    "torch": "2.16.0+cpu"
+  }
+}

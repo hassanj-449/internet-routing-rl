@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+runs_quick/
+results_quick/
+*.monitor.csv
+.vscode/
+.idea/

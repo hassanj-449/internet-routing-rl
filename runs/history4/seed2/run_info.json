@@ -1,0 +1,16 @@
+{
+  "tag": "history4",
+  "seed": 2,
+  "env_kwargs": {
+    "history": 4
+  },
+  "total_timesteps": 300000,
+  "wall_clock_seconds": 338.77552247047424,
+  "hardware": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+    "cpu_count": 8,
+    "device": "cpu",
+    "torch": "2.16.0+cpu"
+  }
+}

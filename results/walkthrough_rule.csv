@@ -1,0 +1,145 @@
+step,time,activity,need_mbps,link,link_id,switched,dropped,quality,cost_$,reward,ogero_up,private_left_%,alfa_left_%,touch_left_%,reading,measured_Ogero,measured_Private,measured_Alfa,measured_Touch,measured_Satellite
+0,00:00,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,12.34,17.42,12.24,8.31,84.55
+1,00:10,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,11.87,32.28,3.97,24.25,57.14
+2,00:20,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,16.11,34.35,1.37,32.62,40.68
+3,00:30,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,11.65,26.29,2.95,9.29,40.31
+4,00:40,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,9.2,46.87,9.4,14.5,29.81
+5,00:50,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,12.47,36.3,6.77,11.8,57.04
+6,01:00,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,7.6,21.5,3.41,8.12,41.38
+7,01:10,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,6.72,31.99,8.8,26.38,56.38
+8,01:20,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,10.67,57.75,11.98,10.37,74.37
+9,01:30,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 13.0)",12.98,45.75,16.02,6.94,67.17
+10,01:40,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,15.06,27.01,13.06,6.52,87.08
+11,01:50,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,12.35,26.62,12.86,4.57,56.75
+12,02:00,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,12.83,26.6,4.34,1.54,48.63
+13,02:10,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,10.33,22.93,2.14,8.42,57.01
+14,02:20,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,14.22,24.34,5.73,4.23,105.02
+15,02:30,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,10.23,30.61,6.68,5.15,63.93
+16,02:40,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,14.49,30.38,6.19,14.43,43.41
+17,02:50,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 8.5)",8.51,44.22,7.46,12.78,62.35
+18,03:00,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 5.7)",5.72,34.2,5.07,24.97,52.46
+19,03:10,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,11.32,49.31,8.46,34.76,68.93
+20,03:20,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,19.15,24.44,6.4,18.79,55.87
+21,03:30,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,9.43,18.74,22.05,18.32,29.95
+22,03:40,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,8.89,42.68,31.09,20.1,30.97
+23,03:50,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,15.55,28.48,26.98,23.56,61.66
+24,04:00,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,13.85,21.57,39.9,32.06,50.14
+25,04:10,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,8.57,27.8,39.09,26.82,43.15
+26,04:20,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,12.74,33.43,31.16,29.75,58.07
+27,04:30,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,15.38,19.32,19.79,31.96,43.33
+28,04:40,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 19.6)",19.63,12.08,38.5,14.04,69.55
+29,04:50,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,18.78,15.6,33.92,35.34,84.73
+30,05:00,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,10.66,79.05,28.99,26.96,40.44
+31,05:10,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,9.6,34.26,20.62,11.3,58.49
+32,05:20,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,10.91,24.92,20.01,37.67,67.21
+33,05:30,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,13.8,29.66,24.69,25.65,37.65
+34,05:40,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,12.01,20.67,34.98,20.17,53.73
+35,05:50,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,12.18,23.25,47.08,18.29,65.62
+36,06:00,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,100,100,100,House idle: stays on Ogero,7.11,28.46,20.79,49.67,51.78
+37,06:10,Streaming,5.0,Private,1,1,0,1.0,0.0,-0.05,1,100,100,100,Moves Ogero -> Private for streaming: Ogero has been falling for 30 min,3.87,41.74,27.25,23.43,71.0
+38,06:20,Streaming,5.0,Ogero,0,1,0,1.0,0.0,-0.05,1,96,100,100,Moves Private -> Ogero for streaming,8.47,22.01,21.79,14.41,107.89
+39,06:30,Streaming,5.0,Private,1,1,0,1.0,0.0,-0.05,1,96,100,100,"Moves Ogero -> Private for streaming: Ogero measures 3.8 Mbps, 5 needed",3.84,38.79,36.39,35.74,95.81
+40,06:40,Streaming,5.0,Private,1,0,0,1.0,0.0,0.0,1,92,100,100,"Stays on Private for streaming (5 Mbps needed, measures 43.2)",1.79,43.23,33.48,23.29,54.4
+41,06:50,Streaming,5.0,Private,1,0,0,1.0,0.0,0.0,1,89,100,100,"Stays on Private for streaming (5 Mbps needed, measures 44.3)",1.75,44.26,20.94,19.99,76.82
+42,07:00,Streaming,5.0,Private,1,0,0,1.0,0.0,0.0,0,85,100,100,"Stays on Private for streaming (5 Mbps needed, measures 30.9)",0.0,30.92,19.59,28.4,54.92
+43,07:10,Streaming,5.0,Private,1,0,0,1.0,0.0,0.0,0,81,100,100,"Stays on Private for streaming (5 Mbps needed, measures 61.7)",0.0,61.72,27.94,19.46,54.37
+44,07:20,Streaming,5.0,Private,1,0,0,1.0,0.0,0.0,0,78,100,100,"Stays on Private for streaming (5 Mbps needed, measures 34.8)",0.0,34.77,11.53,26.2,60.22
+45,07:30,Streaming,5.0,Private,1,0,0,1.0,0.0,0.0,0,74,100,100,"Stays on Private for streaming (5 Mbps needed, measures 22.8)",0.0,22.83,40.97,13.21,86.98
+46,07:40,Idle,0.0,Private,1,0,0,1.0,0.0,0.0,0,70,100,100,House idle: stays on Private,0.0,54.87,20.11,43.7,49.02
+47,07:50,Idle,0.0,Private,1,0,0,1.0,0.0,0.0,0,70,100,100,House idle: stays on Private,0.0,29.89,32.04,52.61,93.29
+48,08:00,Video call,3.0,Private,1,0,0,1.0,0.0,0.0,0,70,100,100,"Stays on Private for video call (3 Mbps needed, measures 20.7)",0.0,20.73,26.29,24.97,52.64
+49,08:10,Video call,3.0,Private,1,0,0,1.0,0.0,0.0,0,68,100,100,Keeps the call on Private (switching would drop it),0.0,19.76,47.52,17.82,144.83
+50,08:20,Video call,3.0,Private,1,0,0,1.0,0.0,0.0,0,65,100,100,Keeps the call on Private (switching would drop it),0.0,14.96,25.22,38.03,27.22
+51,08:30,Video call,3.0,Ogero,0,1,1,1.0,0.0,-3.05,1,63,100,100,CALL DROPPED: changed link during the call,7.87,23.12,22.09,43.32,78.85
+52,08:40,Video call,3.0,Ogero,0,0,0,1.0,0.0,0.0,1,63,100,100,Keeps the call on Ogero (switching would drop it),14.0,27.86,29.71,20.76,61.43
+53,08:50,Video call,3.0,Ogero,0,0,0,1.0,0.0,0.0,1,63,100,100,Keeps the call on Ogero (switching would drop it),8.67,19.52,24.34,27.1,36.32
+54,09:00,Video call,3.0,Ogero,0,0,0,1.0,0.0,0.0,1,63,100,100,Keeps the call on Ogero (switching would drop it),7.42,36.4,44.6,34.98,67.61
+55,09:10,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,63,100,100,House idle: stays on Ogero,15.46,35.33,36.66,27.34,107.3
+56,09:20,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,63,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 16.6)",16.59,27.78,28.5,20.95,64.14
+57,09:30,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,63,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 11.5)",11.52,42.22,30.92,37.85,90.43
+58,09:40,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,63,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 2.9)",2.85,37.61,36.24,15.61,43.86
+59,09:50,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,63,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 1.9)",1.86,47.13,31.46,9.21,44.22
+60,10:00,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,63,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 1.7)",1.73,16.61,43.12,7.52,58.66
+61,10:10,Browsing,1.0,Private,1,1,0,1.0,0.0,-0.05,0,63,100,100,Moves Ogero -> Private for browsing: Ogero has been falling for 30 min,0.0,24.09,42.54,2.44,60.83
+62,10:20,Download,15.0,Private,1,0,0,1.0,0.0,0.0,0,62,100,100,"Stays on Private for download (15 Mbps needed, measures 46.7)",0.0,46.69,33.44,7.21,38.91
+63,10:30,Browsing,1.0,Private,1,0,0,1.0,0.0,0.0,0,51,100,100,"Stays on Private for browsing (1 Mbps needed, measures 41.5)",0.0,41.46,32.73,7.44,46.98
+64,10:40,Video call,3.0,Private,1,0,0,1.0,0.0,0.0,0,50,100,100,"Stays on Private for video call (3 Mbps needed, measures 37.9)",0.0,37.94,38.61,9.23,57.61
+65,10:50,Video call,3.0,Private,1,0,0,1.0,0.0,0.0,0,48,100,100,Keeps the call on Private (switching would drop it),0.0,32.0,25.17,7.97,66.12
+66,11:00,Video call,3.0,Private,1,0,0,1.0,0.0,0.0,0,46,100,100,Keeps the call on Private (switching would drop it),0.0,29.01,35.67,9.21,93.86
+67,11:10,Video call,3.0,Private,1,0,0,1.0,0.0,0.0,0,44,100,100,Keeps the call on Private (switching would drop it),0.0,33.68,45.18,28.21,65.0
+68,11:20,Video call,3.0,Private,1,0,0,1.0,0.0,0.0,0,41,100,100,Keeps the call on Private (switching would drop it),0.0,71.9,42.19,37.54,39.56
+69,11:30,Video call,3.0,Ogero,0,1,1,1.0,0.0,-3.05,1,39,100,100,CALL DROPPED: changed link during the call,10.52,32.99,21.58,22.45,37.69
+70,11:40,Video call,3.0,Ogero,0,0,0,1.0,0.0,0.0,1,39,100,100,Keeps the call on Ogero (switching would drop it),5.84,38.84,28.35,36.23,39.0
+71,11:50,Streaming,5.0,Ogero,0,0,0,1.0,0.0,0.0,1,39,100,100,"Stays on Ogero for streaming (5 Mbps needed, measures 13.5)",13.47,61.83,85.12,26.16,72.22
+72,12:00,Streaming,5.0,Ogero,0,0,0,1.0,0.0,0.0,1,39,100,100,"Stays on Ogero for streaming (5 Mbps needed, measures 5.7)",5.69,29.61,29.39,13.5,48.6
+73,12:10,Streaming,5.0,Ogero,0,0,0,1.0,0.0,0.0,1,39,100,100,"Stays on Ogero for streaming (5 Mbps needed, measures 6.0)",5.99,42.1,29.5,25.35,37.42
+74,12:20,Streaming,5.0,Ogero,0,0,0,1.0,0.0,0.0,1,39,100,100,"Stays on Ogero for streaming (5 Mbps needed, measures 5.4)",5.43,82.23,37.83,24.26,74.05
+75,12:30,Streaming,5.0,Private,1,1,0,1.0,0.0,-0.05,1,39,100,100,"Moves Ogero -> Private for streaming: Ogero measures 4.4 Mbps, 5 needed",4.37,46.11,41.56,50.82,64.92
+76,12:40,Streaming,5.0,Ogero,0,1,0,1.0,0.0,-0.05,1,35,100,100,Moves Private -> Ogero for streaming,11.11,33.36,26.21,25.99,40.2
+77,12:50,Streaming,5.0,Ogero,0,0,0,1.0,0.0,0.0,1,35,100,100,"Stays on Ogero for streaming (5 Mbps needed, measures 8.4)",8.38,46.42,24.88,20.82,83.64
+78,13:00,Streaming,5.0,Private,1,1,0,1.0,0.0,-0.05,1,35,100,100,"Moves Ogero -> Private for streaming: Ogero measures 4.5 Mbps, 5 needed",4.48,89.8,22.35,10.71,40.22
+79,13:10,Streaming,5.0,Ogero,0,1,0,1.0,0.0,-0.05,1,32,100,100,Moves Private -> Ogero for streaming,7.3,30.64,29.61,8.87,64.79
+80,13:20,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 5.2)",5.23,53.01,32.72,3.3,70.94
+81,13:30,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 8.1)",8.08,29.56,38.14,9.78,51.74
+82,13:40,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 4.6)",4.61,43.42,11.32,31.6,64.89
+83,13:50,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,House idle: stays on Ogero,4.38,67.13,31.3,33.1,53.21
+84,14:00,Online game,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,"Stays on Ogero for online game (1 Mbps needed, measures 5.5)",5.49,39.82,31.16,52.46,46.96
+85,14:10,Online game,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,"Stays on Ogero for online game (1 Mbps needed, measures 3.2)",3.2,42.47,28.84,14.11,91.53
+86,14:20,Online game,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,"Stays on Ogero for online game (1 Mbps needed, measures 8.7)",8.74,34.55,31.45,32.9,36.62
+87,14:30,Online game,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,"Stays on Ogero for online game (1 Mbps needed, measures 8.8)",8.81,31.43,17.57,16.33,68.34
+88,14:40,Online game,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,"Stays on Ogero for online game (1 Mbps needed, measures 8.5)",8.53,34.63,16.87,32.22,73.41
+89,14:50,Online game,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,"Stays on Ogero for online game (1 Mbps needed, measures 8.1)",8.07,32.71,32.52,11.5,63.23
+90,15:00,Online game,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,"Stays on Ogero for online game (1 Mbps needed, measures 3.0)",2.95,49.33,23.97,32.71,46.6
+91,15:10,Online game,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,"Stays on Ogero for online game (1 Mbps needed, measures 4.2)",4.2,28.34,37.01,27.32,25.96
+92,15:20,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,House idle: stays on Ogero,4.74,27.83,49.39,26.18,140.13
+93,15:30,Video call,3.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,"Stays on Ogero for video call (3 Mbps needed, measures 11.0)",10.97,39.07,17.42,13.34,60.93
+94,15:40,Video call,3.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,Keeps the call on Ogero (switching would drop it),14.91,37.29,20.55,31.37,53.75
+95,15:50,Video call,3.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,Keeps the call on Ogero (switching would drop it),15.16,49.39,27.32,25.3,47.9
+96,16:00,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,House idle: stays on Ogero,9.28,33.32,30.71,27.62,41.88
+97,16:10,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,House idle: stays on Ogero,5.31,38.57,20.92,28.23,98.68
+98,16:20,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,House idle: stays on Ogero,9.75,39.2,22.32,31.12,51.58
+99,16:30,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 11.7)",11.71,29.15,9.35,17.27,58.97
+100,16:40,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 12.8)",12.78,39.26,4.66,17.62,58.39
+101,16:50,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 9.6)",9.65,41.27,10.55,23.71,102.48
+102,17:00,Streaming,5.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,"Stays on Ogero for streaming (5 Mbps needed, measures 10.1)",10.1,60.11,12.11,19.59,41.13
+103,17:10,Streaming,5.0,Ogero,0,0,0,1.0,0.0,0.0,1,32,100,100,"Stays on Ogero for streaming (5 Mbps needed, measures 6.9)",6.91,18.54,15.02,14.28,48.84
+104,17:20,Streaming,5.0,Private,1,1,0,1.0,0.0,-0.05,1,32,100,100,Moves Ogero -> Private for streaming: Ogero has been falling for 30 min,1.75,28.01,9.27,23.47,86.78
+105,17:30,Streaming,5.0,Private,1,0,0,1.0,0.0,0.0,1,28,100,100,"Stays on Private for streaming (5 Mbps needed, measures 35.6)",3.31,35.6,6.07,12.07,54.01
+106,17:40,Streaming,5.0,Private,1,0,0,1.0,0.0,0.0,1,24,100,100,"Stays on Private for streaming (5 Mbps needed, measures 29.0)",0.83,29.0,8.16,12.86,85.16
+107,17:50,Streaming,5.0,Private,1,0,0,1.0,0.0,0.0,0,20,100,100,"Stays on Private for streaming (5 Mbps needed, measures 34.7)",0.0,34.69,6.11,19.54,56.52
+108,18:00,Streaming,5.0,Private,1,0,0,1.0,0.0,0.0,0,17,100,100,"Stays on Private for streaming (5 Mbps needed, measures 26.7)",0.0,26.69,5.46,11.71,47.0
+109,18:10,Streaming,5.0,Private,1,0,0,1.0,0.0,0.0,0,13,100,100,"Stays on Private for streaming (5 Mbps needed, measures 33.1)",0.0,33.13,6.86,26.5,39.89
+110,18:20,Streaming,5.0,Private,1,0,0,1.0,0.0,0.0,0,9,100,100,"Stays on Private for streaming (5 Mbps needed, measures 23.5)",0.0,23.53,14.28,10.99,47.12
+111,18:30,Streaming,5.0,Private,1,0,0,1.0,0.0,0.0,0,5,100,100,"Stays on Private for streaming (5 Mbps needed, measures 97.0)",0.0,97.01,8.32,17.9,86.53
+112,18:40,Browsing,1.0,Private,1,0,0,1.0,0.0,0.0,0,2,100,100,"Stays on Private for browsing (1 Mbps needed, measures 38.6)",0.0,38.64,10.41,21.36,70.19
+113,18:50,Browsing,1.0,Private,1,0,0,1.0,0.0,0.0,0,1,100,100,"Stays on Private for browsing (1 Mbps needed, measures 53.7)",0.0,53.68,13.97,17.36,67.33
+114,19:00,Browsing,1.0,Ogero,0,1,0,1.0,0.0,-0.05,1,0,100,100,Moves Private -> Ogero for browsing,14.43,48.72,16.36,10.49,30.38
+115,19:10,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 7.2)",7.17,29.79,7.34,5.48,40.82
+116,19:20,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 7.9)",7.92,33.09,6.51,4.54,60.95
+117,19:30,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 5.6)",5.55,13.62,12.05,7.75,73.99
+118,19:40,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 8.0)",8.02,22.1,10.29,5.15,23.33
+119,19:50,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,100,House idle: stays on Ogero,4.96,3.72,9.19,3.32,22.59
+120,20:00,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 16.7)",16.68,10.11,12.82,5.74,30.43
+121,20:10,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,100,House idle: stays on Ogero,5.74,10.57,7.35,8.6,33.63
+122,20:20,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 3.8)",3.81,5.31,15.77,5.86,32.06
+123,20:30,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 2.0)",2.01,11.48,12.06,4.69,38.51
+124,20:40,Browsing,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,100,"Stays on Ogero for browsing (1 Mbps needed, measures 1.1)",1.12,5.07,5.95,4.23,49.84
+125,20:50,Online game,1.0,Private,1,1,0,1.0,0.0,-0.05,0,0,100,100,Moves Ogero -> Private for online game: Ogero has been falling for 30 min,0.0,5.78,8.18,5.72,55.74
+126,21:00,Online game,1.0,Private,1,0,0,1.0,0.0,0.0,0,0,100,100,"Stays on Private for online game (1 Mbps needed, measures 2.3)",0.0,2.26,8.38,8.89,34.21
+127,21:10,Online game,1.0,Private,1,0,0,1.0,0.0,0.0,0,0,100,100,"Stays on Private for online game (1 Mbps needed, measures 2.3)",0.0,2.35,32.15,5.28,33.42
+128,21:20,Online game,1.0,Ogero,0,1,0,1.0,0.0,-0.05,1,0,100,100,Moves Private -> Ogero for online game: Private has been falling for 30 min,10.07,1.46,22.71,2.57,147.79
+129,21:30,Online game,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,100,"Stays on Ogero for online game (1 Mbps needed, measures 8.8)",8.83,1.54,14.92,2.97,40.44
+130,21:40,Online game,1.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,100,"Stays on Ogero for online game (1 Mbps needed, measures 7.7)",7.66,2.16,14.92,6.71,184.44
+131,21:50,Idle,0.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,100,House idle: stays on Ogero,7.3,1.94,6.42,4.1,38.59
+132,22:00,Streaming,5.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,100,"Stays on Ogero for streaming (5 Mbps needed, measures 6.5)",6.45,1.71,12.08,7.72,40.28
+133,22:10,Streaming,5.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,100,"Stays on Ogero for streaming (5 Mbps needed, measures 9.7)",9.71,2.4,18.11,5.24,46.34
+134,22:20,Streaming,5.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,100,"Stays on Ogero for streaming (5 Mbps needed, measures 11.4)",11.37,3.53,18.91,4.86,66.67
+135,22:30,Streaming,5.0,Touch,3,1,0,1.0,0.15,-0.2,1,0,100,100,"Moves Ogero -> Touch for streaming: Ogero measures 5.0 Mbps, 5 needed",4.99,2.81,4.64,7.18,53.46
+136,22:40,Streaming,5.0,Ogero,0,1,0,1.0,0.0,-0.05,1,0,100,81,"Moves Touch -> Ogero for streaming: Touch measures 4.9 Mbps, 5 needed",6.22,1.78,3.98,4.91,55.5
+137,22:50,Streaming,5.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,81,"Stays on Ogero for streaming (5 Mbps needed, measures 7.4)",7.38,2.3,12.6,5.24,51.51
+138,23:00,Streaming,5.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,81,"Stays on Ogero for streaming (5 Mbps needed, measures 5.4)",5.38,1.48,15.37,8.12,58.73
+139,23:10,Streaming,5.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,81,"Stays on Ogero for streaming (5 Mbps needed, measures 7.9)",7.89,1.72,3.72,7.24,47.72
+140,23:20,Streaming,5.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,81,"Stays on Ogero for streaming (5 Mbps needed, measures 5.7)",5.67,2.33,6.28,4.21,56.96
+141,23:30,Streaming,5.0,Ogero,0,0,0,1.0,0.0,0.0,1,0,100,81,"Stays on Ogero for streaming (5 Mbps needed, measures 5.3)",5.3,2.23,4.16,4.85,45.25
+142,23:40,Streaming,5.0,Touch,3,1,0,1.0,0.15,-0.2,1,0,100,81,Moves Ogero -> Touch for streaming: Ogero has been falling for 30 min,3.87,1.8,9.36,5.21,45.49
+143,23:50,Streaming,5.0,Ogero,0,1,0,1.0,0.0,-0.05,1,0,100,62,Moves Touch -> Ogero for streaming,6.0,1.72,4.19,5.42,43.33
